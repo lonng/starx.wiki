@@ -2,7 +2,7 @@
 
 ### 服务器
 
-1. 在`$GOPATH/src`下面新建一个文件夹`hello_world`, 复制StarX目录下的`config-examples`到新建的目录，并把文件夹名字改为`config`
+1. 在`$GOPATH/src`下面新建一个文件夹`hello_world`, 复制StarX目录下的`config-examples`到新建的目录，并把文件夹名字改为`configs`
 2. 新建`main.go`
 ```
 package main
