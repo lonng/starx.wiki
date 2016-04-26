@@ -6,4 +6,4 @@ StarX目前有一个demo，包含[Unity3D客户端](https://github.com/chrislonn
 
 下面是StarX的入门系列教程：
 
-1. HelloWorld
+1. [HelloWorld](https://github.com/chrislonng/starx/wiki/Get-Start)
